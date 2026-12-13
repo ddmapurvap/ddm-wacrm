@@ -173,6 +173,10 @@ Full walkthrough with screenshots:
 > (Vercel, Railway, your own VPS). Hostinger is recommended, not
 > required._
 
+## DDM setup
+
+For DDM-specific deployment and operating guidance, see [docs/DDM_SETUP.md](./docs/DDM_SETUP.md).
+
 ## Documentation
 
 Full self-host documentation — Supabase migrations, WhatsApp Business
