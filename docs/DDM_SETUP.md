@@ -8,7 +8,7 @@ Use WACRM as a shared team inbox for inbound property enquiries, with conversati
 
 WACRM connects to the official WhatsApp Business Platform (Cloud API). It does not connect to an ordinary personal WhatsApp inbox or read unrelated chats. The assistant can only read conversations that reach this WACRM account through the connected business number and that the API key is allowed to access.
 
-Before connecting an existing business number, confirm its eligibility and the effect of onboarding with Meta. Do not move DDM's current number or interrupt customer messaging until the cutover path has been checked.
+DDM has an existing official WhatsApp Business number selected for this rollout. Keep the exact number out of this public repository; enter it only in Meta's private onboarding flow and the protected WACRM settings. WACRM's current [WhatsApp setup guide](https://wacrm.tech/docs/whatsapp-setup) requires a number that is not already in use in the regular WhatsApp or WhatsApp Business mobile app. Meta also documents a Business App coexistence option, but WACRM's guide does not document support for that onboarding path. If DDM's number is currently active in the WhatsApp Business app, confirm compatibility with WACRM and complete an end-to-end pilot before any migration or cutover. Do not risk interrupting DDM's customer messaging.
 
 ## DDM workflow to configure
 
